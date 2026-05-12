@@ -1,0 +1,1 @@
+pyinstaller -F -w --icon=archer_22.ico RPG.py
